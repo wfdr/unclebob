@@ -7,6 +7,7 @@ import Search from './pages/Search';
 import ProductDetail from './pages/ProductDetail';
 import Comparison from './pages/Comparison';
 import Industries from './pages/Industries';
+import CarInsuranceChat from './pages/CarInsuranceChat';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -21,15 +22,18 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <Router>
-        <Layout>
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/search" element={<Search />} />
-            <Route path="/products/:id" element={<ProductDetail />} />
-            <Route path="/compare" element={<Comparison />} />
-            <Route path="/industries" element={<Industries />} />
-          </Routes>
-        </Layout>
+        <Routes>
+          {/* Car Insurance Chat - Full page experience without Layout */}
+          <Route path="/" element={<CarInsuranceChat />} />
+          <Route path="/car-insurance" element={<CarInsuranceChat />} />
+
+          {/* Other pages with Layout */}
+          <Route path="/home" element={<Layout><Home /></Layout>} />
+          <Route path="/search" element={<Layout><Search /></Layout>} />
+          <Route path="/products/:id" element={<Layout><ProductDetail /></Layout>} />
+          <Route path="/compare" element={<Layout><Comparison /></Layout>} />
+          <Route path="/industries" element={<Layout><Industries /></Layout>} />
+        </Routes>
       </Router>
     </QueryClientProvider>
   );
