@@ -1,0 +1,73 @@
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy==2.0.25
+alembic==1.13.1
+psycopg2-binary==2.9.9
+asyncpg==0.29.0
+
+# Caching & Task Queue
+redis==5.0.1
+celery==5.3.6
+
+# Web Scraping
+beautifulsoup4==4.12.3
+scrapy==2.11.0
+selenium==4.17.2
+playwright==1.41.1
+requests==2.31.0
+httpx==0.26.0
+
+# NLP
+spacy==3.7.2
+transformers==4.37.1
+torch==2.1.2
+sentence-transformers==2.3.1
+nltk==3.8.1
+textblob==0.17.1
+
+# ML & Recommender Systems
+scikit-learn==1.4.0
+numpy==1.26.3
+pandas==2.2.0
+scipy==1.12.0
+surprise==0.1
+implicit==0.7.2
+lightfm==1.17
+tensorflow==2.15.0
+
+# Time Series & Forecasting
+prophet==1.1.5
+statsmodels==0.14.1
+
+# Reinforcement Learning
+stable-baselines3==2.2.1
+gymnasium==0.29.1
+
+# AI/Chatbot
+openai==1.10.0
+langchain==0.1.4
+langchain-openai==0.0.5
+
+# Utilities
+python-dotenv==1.0.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Monitoring & Logging
+prometheus-client==0.19.0
+sentry-sdk==1.40.0
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+httpx==0.26.0
+faker==22.6.0
